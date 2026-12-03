@@ -32,9 +32,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 case 'save_category':
                     $name = trim((string)($_POST['name'] ?? '')); if ($name === '') throw new RuntimeException('Category name is required.');
                     $id = (string)($_POST['id'] ?? ''); $ci = $id !== '' ? $cidx($id) : null; $new = $upload();
-                    if ($ci === null) { $m['categories'][] = ['id' => new_id('c'), 'name' => $name, 'image' => $new, 'items' => []]; flash('ok', 'Category added.'); }
+                    if ($ci === null) { $m['categories'][] = ['id' => new_id('c'), 'name' => $name, 'name_ar' => trim((string)($_POST['name_ar'] ?? '')), 'image' => $new, 'items' => []]; flash('ok', 'Category added.'); }
                     else {
-                        $c = &$m['categories'][$ci]; $c['name'] = $name;
+                        $c = &$m['categories'][$ci]; $c['name'] = $name; $c['name_ar'] = trim((string)($_POST['name_ar'] ?? ''));
                         if ($new || !empty($_POST['remove_image'])) { delete_image($c['image'] ?? null); $c['image'] = $new; }
                         flash('ok', 'Category saved.');
                     }
@@ -52,7 +52,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     $pr = trim(str_replace(',', '.', (string)($_POST['price'] ?? '')));
                     if ($pr !== '' && (!is_numeric($pr) || (float)$pr < 0)) throw new RuntimeException('Price must be a number.');
                     $cat = $cidx((string)($_POST['category'] ?? '')); if ($cat === null) throw new RuntimeException('Choose a category (add one first).');
-                    $item = ['name' => $name, 'description' => trim((string)($_POST['description'] ?? '')), 'price' => $pr === '' ? null : (float)$pr + 0, 'available' => !empty($_POST['available']), 'badge' => ($_POST['badge'] ?? '') ?: null];
+                    $item = ['name' => $name, 'name_ar' => trim((string)($_POST['name_ar'] ?? '')), 'description_ar' => trim((string)($_POST['description_ar'] ?? '')), 'description' => trim((string)($_POST['description'] ?? '')), 'price' => $pr === '' ? null : (float)$pr + 0, 'available' => !empty($_POST['available']), 'badge' => ($_POST['badge'] ?? '') ?: null];
                     $id = (string)($_POST['id'] ?? ''); $new = $upload(); $at = $id !== '' ? $find($id) : null;
                     if ($at === null) { $item['id'] = new_id('p'); $item['image'] = $new; $m['categories'][$cat]['items'][] = $item; flash('ok', 'Product added.'); }
                     else {
@@ -111,12 +111,14 @@ $tok = '<input type="hidden" name="csrf" value="' . esc($csrf) . '">';
 <h2><?= $editP ? 'Edit product' : 'Add product' ?></h2>
 <?php if (!$cats): ?><p class="msg err">Add a category first (Categories tab).</p><?php endif ?>
 <div class="grid">
-<label>Product name<input name="name" required maxlength="80" value="<?= esc($editP['name'] ?? '') ?>"></label>
+<label>Product name (English)<input name="name" required maxlength="80" value="<?= esc($editP['name'] ?? '') ?>"></label>
+<label>اسم المنتج (عربي)<input name="name_ar" dir="rtl" maxlength="80" value="<?= esc($editP['name_ar'] ?? '') ?>"></label>
 <label>Price (<?= esc($cur) ?>)<input name="price" inputmode="decimal" placeholder="e.g. 65" value="<?= esc($editP['price'] ?? '') ?>"></label>
 <label>Category<select name="category"><?php foreach ($cats as $c): ?><option value="<?= esc($c['id']) ?>" <?= $c['id'] === $selCat ? 'selected' : '' ?>><?= esc($c['name']) ?></option><?php endforeach ?></select></label>
 <label>Badge<select name="badge"><?php foreach (['' => 'None', 'Best Seller' => 'Best Seller', 'New' => 'New', 'Recommended' => 'Recommended'] as $k => $v): ?><option value="<?= esc($k) ?>" <?= ($editP['badge'] ?? '') === $k ? 'selected' : '' ?>><?= esc($v) ?></option><?php endforeach ?></select></label>
 </div>
 <label>Description (optional)<input name="description" maxlength="160" value="<?= esc($editP['description'] ?? '') ?>"></label>
+<label>الوصف (اختياري)<input name="description_ar" dir="rtl" maxlength="160" value="<?= esc($editP['description_ar'] ?? '') ?>"></label>
 <div class="imgrow"><div id="prev"><?= $thumb($editP['image'] ?? null) ?></div>
 <label>Image<input type="file" name="image" accept="image/jpeg,image/png,image/webp" data-prev="prev"></label></div>
 <?php if (!empty($editP['image'])): ?><label class="chk"><input type="checkbox" name="remove_image" value="1"> Remove current image</label><?php endif ?>
@@ -125,7 +127,7 @@ $tok = '<input type="hidden" name="csrf" value="' . esc($csrf) . '">';
 </form>
 <?php foreach ($cats as $c): ?><section class="card"><h3><?= esc($c['name']) ?> <span class="muted">(<?= count($c['items']) ?>)</span></h3>
 <?php if (!$c['items']): ?><p class="muted">No products yet.</p><?php endif ?>
-<?php foreach ($c['items'] as $i): ?><div class="li<?= ($i['available'] ?? true) ? '' : ' off' ?>"><?= $thumb($i['image'] ?? null) ?><div class="grow"><b><?= esc($i['name']) ?></b><div class="muted"><?= ($i['price'] ?? null) === null ? 'No price' : esc($i['price'] . ' ' . $cur) ?><?= ($i['available'] ?? true) ? '' : ' · Unavailable' ?></div></div>
+<?php foreach ($c['items'] as $i): ?><div class="li<?= ($i['available'] ?? true) ? '' : ' off' ?>"><?= $thumb($i['image'] ?? null) ?><div class="grow"><b><?= esc($i['name']) ?></b><?= !empty($i['name_ar']) ? ' <span class="muted" dir="rtl">' . esc($i['name_ar']) . '</span>' : '' ?><div class="muted"><?= ($i['price'] ?? null) === null ? 'No price' : esc($i['price'] . ' ' . $cur) ?><?= ($i['available'] ?? true) ? '' : ' · Unavailable' ?></div></div>
 <a class="btn" href="?edit_p=<?= esc($i['id']) ?>#pform">Edit</a>
 <form method="post" data-confirm="Delete “<?= esc($i['name']) ?>”?"><?= $tok ?><input type="hidden" name="action" value="delete_product"><input type="hidden" name="id" value="<?= esc($i['id']) ?>"><button class="btn danger">Delete</button></form></div>
 <?php endforeach ?></section><?php endforeach ?>
@@ -133,12 +135,13 @@ $tok = '<input type="hidden" name="csrf" value="' . esc($csrf) . '">';
 <?php elseif ($tab === 'categories'): ?>
 <form method="post" enctype="multipart/form-data" class="card"><?= $tok ?><input type="hidden" name="action" value="save_category"><input type="hidden" name="id" value="<?= esc($editC['id'] ?? '') ?>">
 <h2><?= $editC ? 'Edit category' : 'Add category' ?></h2>
-<label>Category name<input name="name" required maxlength="60" value="<?= esc($editC['name'] ?? '') ?>"></label>
+<label>Category name (English)<input name="name" required maxlength="60" value="<?= esc($editC['name'] ?? '') ?>"></label>
+<label>اسم القسم (عربي)<input name="name_ar" dir="rtl" maxlength="60" value="<?= esc($editC['name_ar'] ?? '') ?>"></label>
 <div class="imgrow"><div id="prev"><?= $thumb($editC['image'] ?? null) ?></div><label>Image<input type="file" name="image" accept="image/jpeg,image/png,image/webp" data-prev="prev"></label></div>
 <?php if (!empty($editC['image'])): ?><label class="chk"><input type="checkbox" name="remove_image" value="1"> Remove current image</label><?php endif ?>
 <div class="row"><button class="btn primary"><?= $editC ? 'Save changes' : 'Add category' ?></button><?php if ($editC): ?><a class="btn ghost" href="?tab=categories">Cancel</a><?php endif ?></div></form>
 <section class="card"><h3>Categories <span class="muted">(order = order on the menu)</span></h3>
-<?php foreach ($cats as $n => $c): ?><div class="li"><?= $thumb($c['image'] ?? null) ?><div class="grow"><b><?= esc($c['name']) ?></b><div class="muted"><?= count($c['items']) ?> products</div></div>
+<?php foreach ($cats as $n => $c): ?><div class="li"><?= $thumb($c['image'] ?? null) ?><div class="grow"><b><?= esc($c['name']) ?></b><?= !empty($c['name_ar']) ? ' <span class="muted" dir="rtl">' . esc($c['name_ar']) . '</span>' : '' ?><div class="muted"><?= count($c['items']) ?> products</div></div>
 <form method="post"><?= $tok ?><input type="hidden" name="action" value="move_category"><input type="hidden" name="id" value="<?= esc($c['id']) ?>"><button class="btn" name="dir" value="up" <?= $n === 0 ? 'disabled' : '' ?> aria-label="Move up">↑</button><button class="btn" name="dir" value="down" <?= $n === count($cats) - 1 ? 'disabled' : '' ?> aria-label="Move down">↓</button></form>
 <a class="btn" href="?tab=categories&edit_c=<?= esc($c['id']) ?>">Edit</a>
 <form method="post" data-confirm="Delete “<?= esc($c['name']) ?>” and its <?= count($c['items']) ?> products?"><?= $tok ?><input type="hidden" name="action" value="delete_category"><input type="hidden" name="id" value="<?= esc($c['id']) ?>"><button class="btn danger">Delete</button></form></div>

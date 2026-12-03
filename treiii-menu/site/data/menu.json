@@ -7,7 +7,9 @@
     "url": "https://treiii.online",
     "lang": "en",
     "currency": "EGP",
-    "ogImage": "assets/og.png"
+    "ogImage": "assets/og.png",
+    "tagline_ar": "قهوة تُحضَّر بعناية.",
+    "currency_ar": "ج.م"
   },
   "categories": [
     {
@@ -18,1015 +20,135 @@
         {
           "name": "Single Espresso",
           "description": "",
-          "price": 50,
+          "price": 40,
           "available": true,
           "badge": null,
+          "id": "p001",
           "image": null,
-          "id": "p001"
+          "name_ar": "سنجل اسبريسو"
         },
         {
           "name": "Double Espresso",
           "description": "",
-          "price": 75,
+          "price": 60,
           "available": true,
           "badge": null,
+          "id": "p002",
           "image": null,
-          "id": "p002"
+          "name_ar": "دبل اسبريسو"
         },
         {
           "name": "Macchiato",
           "description": "",
-          "price": 80,
+          "price": 65,
           "available": true,
           "badge": null,
+          "id": "p003",
           "image": null,
-          "id": "p003"
+          "name_ar": "ميكاتو"
         },
         {
           "name": "Cortado",
           "description": "",
-          "price": 90,
+          "price": 70,
           "available": true,
           "badge": null,
+          "id": "p004",
           "image": null,
-          "id": "p004"
+          "name_ar": "كورتادو"
         },
         {
           "name": "Flat White",
           "description": "",
-          "price": 95,
+          "price": 85,
           "available": true,
           "badge": null,
+          "id": "p005",
           "image": null,
-          "id": "p005"
+          "name_ar": "فلات وايت"
         },
         {
           "name": "Latte",
           "description": "",
-          "price": 100,
+          "price": 90,
           "available": true,
           "badge": null,
+          "id": "p006",
           "image": null,
-          "id": "p006"
+          "name_ar": "لاتيه"
         },
         {
           "name": "Cappuccino",
           "description": "",
-          "price": 100,
+          "price": 90,
           "available": true,
           "badge": null,
+          "id": "p007",
           "image": null,
-          "id": "p007"
+          "name_ar": "كابتشينو"
         },
         {
           "name": "Spanish Latte",
           "description": "",
-          "price": 110,
+          "price": 100,
           "available": true,
           "badge": null,
+          "id": "p008",
           "image": null,
-          "id": "p008"
+          "name_ar": "اسبانيش لاتيه"
         },
         {
           "name": "Mocha",
           "description": "",
-          "price": 110,
+          "price": 100,
           "available": true,
           "badge": null,
+          "id": "p009",
           "image": null,
-          "id": "p009"
+          "name_ar": "موكا"
         },
         {
           "name": "White Mocha",
           "description": "",
-          "price": 110,
+          "price": 100,
           "available": true,
           "badge": null,
+          "id": "p010",
           "image": null,
-          "id": "p010"
+          "name_ar": "وايت موكا"
         },
         {
           "name": "Americano",
           "description": "",
-          "price": 80,
+          "price": 70,
           "available": true,
           "badge": null,
+          "id": "p011",
           "image": null,
-          "id": "p011"
+          "name_ar": "امريكانو"
         },
         {
           "name": "Avocado",
           "description": "",
-          "price": 95,
+          "price": 75,
           "available": true,
           "badge": null,
+          "id": "p012",
           "image": null,
-          "id": "p012"
-        }
-      ]
-    },
-    {
-      "id": "c01",
-      "name": "Iced Drink",
-      "image": null,
-      "items": [
-        {
-          "name": "Latte",
-          "description": "",
-          "price": 105,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p013"
-        },
-        {
-          "name": "Spanish Latte",
-          "description": "",
-          "price": 115,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p014"
-        },
-        {
-          "name": "Cappuccino",
-          "description": "",
-          "price": 105,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p015"
-        },
-        {
-          "name": "Mocha",
-          "description": "",
-          "price": 115,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p016"
-        },
-        {
-          "name": "White Mocha",
-          "description": "",
-          "price": 115,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p017"
+          "name_ar": "افوكادو"
         },
         {
           "name": "Caramel Macchiato",
           "description": "",
-          "price": 115,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p018"
-        },
-        {
-          "name": "Dirty Espresso",
-          "description": "",
-          "price": 130,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p019"
-        },
-        {
-          "name": "Americano",
-          "description": "",
           "price": 90,
           "available": true,
           "badge": null,
+          "id": "p7ee5e9f9",
           "image": null,
-          "id": "p020"
+          "name_ar": "كراميل ميكاتو"
         }
-      ]
-    },
-    {
-      "id": "c02",
-      "name": "Ice Tea",
-      "image": null,
-      "items": [
-        {
-          "name": "Classic",
-          "description": "",
-          "price": 60,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p021"
-        },
-        {
-          "name": "Milk",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p022"
-        },
-        {
-          "name": "Peach",
-          "description": "",
-          "price": 90,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p023"
-        },
-        {
-          "name": "Passion",
-          "description": "",
-          "price": 90,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p024"
-        },
-        {
-          "name": "Raspberry",
-          "description": "",
-          "price": 90,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p025"
-        }
-      ]
-    },
-    {
-      "id": "c03",
-      "name": "Milkshake",
-      "image": null,
-      "items": [
-        {
-          "name": "Vanilla",
-          "description": "",
-          "price": 95,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p026"
-        },
-        {
-          "name": "Chocolate",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p027"
-        },
-        {
-          "name": "Caramel",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p028"
-        },
-        {
-          "name": "Nutella",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p029"
-        },
-        {
-          "name": "Oreo",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p030"
-        },
-        {
-          "name": "Lotus",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p031"
-        },
-        {
-          "name": "Kinder",
-          "description": "",
-          "price": 120,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p032"
-        },
-        {
-          "name": "Pistachio",
-          "description": "",
-          "price": 140,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p033"
-        },
-        {
-          "name": "Blueberry",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p034"
-        },
-        {
-          "name": "Strawberry",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p035"
-        },
-        {
-          "name": "Mango",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p036"
-        },
-        {
-          "name": "Peach",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p037"
-        },
-        {
-          "name": "Raspberry",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p038"
-        }
-      ]
-    },
-    {
-      "id": "c04",
-      "name": "Mojito",
-      "image": null,
-      "items": [
-        {
-          "name": "Virgin",
-          "description": "",
-          "price": 75,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p039"
-        },
-        {
-          "name": "Blueberry",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p040"
-        },
-        {
-          "name": "Strawberry",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p041"
-        },
-        {
-          "name": "Raspberry",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p042"
-        },
-        {
-          "name": "Peach",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p043"
-        },
-        {
-          "name": "Passion",
-          "description": "",
-          "price": 105,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p044"
-        },
-        {
-          "name": "Mango",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p045"
-        },
-        {
-          "name": "Blue Coconut",
-          "description": "",
-          "price": 105,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p046"
-        },
-        {
-          "name": "Pomegranate",
-          "description": "",
-          "price": 105,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p047"
-        }
-      ]
-    },
-    {
-      "id": "c05",
-      "name": "Frappe",
-      "image": null,
-      "items": [
-        {
-          "name": "Vanilla",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p048"
-        },
-        {
-          "name": "Caramel",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p049"
-        },
-        {
-          "name": "Salted Caramel",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p050"
-        },
-        {
-          "name": "Nutella",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p051"
-        },
-        {
-          "name": "Lotus",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p052"
-        }
-      ]
-    },
-    {
-      "id": "c06",
-      "name": "Fresh Juice",
-      "image": null,
-      "items": [
-        {
-          "name": "Mango",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p053"
-        },
-        {
-          "name": "Strawberry",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p054"
-        },
-        {
-          "name": "Guava",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p055"
-        },
-        {
-          "name": "Banana Milk",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p056"
-        },
-        {
-          "name": "Kiwi",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p057"
-        },
-        {
-          "name": "Avocado",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p058"
-        },
-        {
-          "name": "Orange",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p059"
-        },
-        {
-          "name": "Lemon Mint",
-          "description": "",
-          "price": 75,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p060"
-        },
-        {
-          "name": "Watermelon",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p061"
-        }
-      ]
-    },
-    {
-      "id": "c07",
-      "name": "Smoothie",
-      "image": null,
-      "items": [
-        {
-          "name": "Mango",
-          "description": "",
-          "price": 90,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p062"
-        },
-        {
-          "name": "Strawberry",
-          "description": "",
-          "price": 90,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p063"
-        },
-        {
-          "name": "Blueberry",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p064"
-        },
-        {
-          "name": "Watermelon",
-          "description": "",
-          "price": 90,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p065"
-        },
-        {
-          "name": "Lemon Mint",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p066"
-        }
-      ]
-    },
-    {
-      "id": "c08",
-      "name": "Matcha",
-      "image": null,
-      "items": [
-        {
-          "name": "Hot Latte",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p067"
-        },
-        {
-          "name": "Hot Spanish",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p068"
-        },
-        {
-          "name": "Latte",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p069"
-        },
-        {
-          "name": "Spanish",
-          "description": "",
-          "price": 115,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p070"
-        },
-        {
-          "name": "Blueberry",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p071"
-        },
-        {
-          "name": "Strawberry",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p072"
-        },
-        {
-          "name": "Caramel",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p073"
-        },
-        {
-          "name": "Mango",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p074"
-        }
-      ]
-    },
-    {
-      "id": "c09",
-      "name": "Crepe",
-      "image": null,
-      "items": [
-        {
-          "name": "Dubai",
-          "description": "",
-          "price": 180,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p075"
-        },
-        {
-          "name": "Basic Crepe",
-          "description": "",
-          "price": 140,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p076"
-        },
-        {
-          "name": "Nutella",
-          "description": "",
-          "price": 120,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p077"
-        },
-        {
-          "name": "Fettuccine",
-          "description": "",
-          "price": 120,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p078"
-        }
-      ]
-    },
-    {
-      "id": "c10",
-      "name": "Waffle",
-      "image": null,
-      "items": [
-        {
-          "name": "Nutella",
-          "description": "",
-          "price": 70,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p079"
-        },
-        {
-          "name": "Lotus",
-          "description": "",
-          "price": 70,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p080"
-        },
-        {
-          "name": "Pistachio",
-          "description": "",
-          "price": 120,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p081"
-        },
-        {
-          "name": "Kinder",
-          "description": "",
-          "price": 120,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p082"
-        },
-        {
-          "name": "Four Seasons",
-          "description": "",
-          "price": 120,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p083"
-        },
-        {
-          "name": "Nutella Fruit",
-          "description": "",
-          "price": 100,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p084"
-        },
-        {
-          "name": "White Oreo",
-          "description": "",
-          "price": 120,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p085"
-        }
-      ]
-    },
-    {
-      "id": "c11",
-      "name": "Waffle Addition",
-      "image": null,
-      "items": [
-        {
-          "name": "Fruits",
-          "description": "",
-          "price": 30,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p086"
-        },
-        {
-          "name": "Nuts",
-          "description": "",
-          "price": 30,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p087"
-        }
-      ]
-    },
-    {
-      "id": "c12",
-      "name": "Pancakes",
-      "image": null,
-      "items": [
-        {
-          "name": "Nutella — 12 pcs",
-          "description": "",
-          "price": 60,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p088"
-        },
-        {
-          "name": "Nutella — 20 pcs",
-          "description": "",
-          "price": 90,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p089"
-        },
-        {
-          "name": "Lotus — 12 pcs",
-          "description": "",
-          "price": 60,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p090"
-        },
-        {
-          "name": "Lotus — 20 pcs",
-          "description": "",
-          "price": 90,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p091"
-        },
-        {
-          "name": "Kinder — 12 pcs",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p092"
-        },
-        {
-          "name": "Kinder — 20 pcs",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p093"
-        },
-        {
-          "name": "Pistachio — 12 pcs",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p094"
-        },
-        {
-          "name": "Pistachio — 20 pcs",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p095"
-        },
-        {
-          "name": "Four Seasons — 12 pcs",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p096"
-        },
-        {
-          "name": "Four Seasons — 20 pcs",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p097"
-        },
-        {
-          "name": "Fruit — 12 pcs",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p098"
-        },
-        {
-          "name": "Fruit — 20 pcs",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p099"
-        },
-        {
-          "name": "Oreo — 12 pcs",
-          "description": "",
-          "price": 80,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p100"
-        },
-        {
-          "name": "Oreo — 20 pcs",
-          "description": "",
-          "price": 110,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p101"
-        },
-        {
-          "name": "White — 12 pcs",
-          "description": "",
-          "price": 60,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p102"
-        },
-        {
-          "name": "White — 20 pcs",
-          "description": "",
-          "price": 90,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p103"
-        }
-      ]
+      ],
+      "name_ar": "مشروبات ساخنة"
     },
     {
       "id": "c13",
@@ -1040,7 +162,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p104"
+          "id": "p104",
+          "name_ar": "كلاسيك"
         },
         {
           "name": "Marshmallow",
@@ -1049,7 +172,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p105"
+          "id": "p105",
+          "name_ar": "مارشميلو"
         },
         {
           "name": "Marshmallow Fluff",
@@ -1058,7 +182,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p106"
+          "id": "p106",
+          "name_ar": "مارشميلو فلف"
         },
         {
           "name": "Chocolos",
@@ -1067,122 +192,891 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p107"
+          "id": "p107",
+          "name_ar": "تشولوز"
         }
-      ]
+      ],
+      "name_ar": "هوت شوكليت"
     },
     {
-      "id": "c14",
-      "name": "Om Ali",
+      "id": "c01",
+      "name": "Ice Drink",
       "image": null,
       "items": [
         {
-          "name": "Nutella",
+          "name": "Latte",
           "description": "",
-          "price": 90,
+          "price": 95,
           "available": true,
           "badge": null,
+          "id": "p013",
           "image": null,
-          "id": "p108"
+          "name_ar": "لاتيه"
         },
         {
-          "name": "Plain",
+          "name": "Spanish Latte",
           "description": "",
-          "price": 80,
+          "price": 100,
           "available": true,
           "badge": null,
+          "id": "p014",
           "image": null,
-          "id": "p109"
+          "name_ar": "اسبانيش لاتيه"
         },
         {
-          "name": "Nuts",
+          "name": "Cappuccino",
           "description": "",
-          "price": 80,
+          "price": 95,
           "available": true,
           "badge": null,
+          "id": "p015",
           "image": null,
-          "id": "p110"
+          "name_ar": "كابتشينو"
         },
         {
-          "name": "Fruit",
+          "name": "Mocha",
           "description": "",
-          "price": 90,
+          "price": 100,
           "available": true,
           "badge": null,
+          "id": "p016",
           "image": null,
-          "id": "p111"
+          "name_ar": "موكا"
         },
         {
-          "name": "Tri",
+          "name": "White Mocha",
+          "description": "",
+          "price": 105,
+          "available": true,
+          "badge": null,
+          "id": "p017",
+          "image": null,
+          "name_ar": "وايت موكا"
+        },
+        {
+          "name": "Caramel Macchiato",
+          "description": "",
+          "price": 100,
+          "available": true,
+          "badge": null,
+          "id": "p018",
+          "image": null,
+          "name_ar": "كراميل ميكاتو"
+        },
+        {
+          "name": "Dirty Espresso",
           "description": "",
           "price": 130,
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p112"
+          "id": "p019",
+          "name_ar": "ديرتي اسبريسو"
+        },
+        {
+          "name": "Americano",
+          "description": "",
+          "price": 75,
+          "available": true,
+          "badge": null,
+          "id": "p020",
+          "image": null,
+          "name_ar": "امريكانو"
         }
-      ]
+      ],
+      "name_ar": "مشروبات مثلجة"
     },
     {
-      "id": "c15",
-      "name": "Freska",
+      "id": "c03",
+      "name": "Milkshake",
       "image": null,
       "items": [
         {
+          "name": "Vanilla",
+          "description": "",
+          "price": 85,
+          "available": true,
+          "badge": null,
+          "id": "p026",
+          "image": null,
+          "name_ar": "فانيليا"
+        },
+        {
+          "name": "Chocolate",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p027",
+          "image": null,
+          "name_ar": "شوكليت"
+        },
+        {
+          "name": "Caramel",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p028",
+          "image": null,
+          "name_ar": "كراميل"
+        },
+        {
           "name": "Nutella",
           "description": "",
-          "price": 40,
+          "price": 95,
           "available": true,
           "badge": null,
+          "id": "p029",
           "image": null,
-          "id": "p113"
-        },
-        {
-          "name": "Lotus",
-          "description": "",
-          "price": 40,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p114"
-        },
-        {
-          "name": "Pistachio",
-          "description": "",
-          "price": 60,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p115"
-        },
-        {
-          "name": "Kinder",
-          "description": "",
-          "price": 60,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p116"
+          "name_ar": "نوتيلا"
         },
         {
           "name": "Oreo",
           "description": "",
-          "price": 60,
+          "price": 100,
           "available": true,
           "badge": null,
+          "id": "p030",
           "image": null,
-          "id": "p117"
+          "name_ar": "أوريو"
+        },
+        {
+          "name": "Lotus",
+          "description": "",
+          "price": 95,
+          "available": true,
+          "badge": null,
+          "id": "p031",
+          "image": null,
+          "name_ar": "لوتس"
+        },
+        {
+          "name": "Kinder",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "id": "p032",
+          "image": null,
+          "name_ar": "كيندر"
+        },
+        {
+          "name": "Pistachio",
+          "description": "",
+          "price": 120,
+          "available": true,
+          "badge": null,
+          "id": "p033",
+          "image": null,
+          "name_ar": "بيستاشيو"
+        },
+        {
+          "name": "Blueberry",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p034",
+          "image": null,
+          "name_ar": "بلوبيري"
         },
         {
           "name": "Strawberry",
           "description": "",
-          "price": 60,
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p035",
+          "image": null,
+          "name_ar": "فراولة"
+        },
+        {
+          "name": "Mango",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p036",
+          "image": null,
+          "name_ar": "مانجا"
+        },
+        {
+          "name": "Peach",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p037",
+          "image": null,
+          "name_ar": "خوخ"
+        },
+        {
+          "name": "Raspberry",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p038",
+          "image": null,
+          "name_ar": "رازبيري"
+        }
+      ],
+      "name_ar": "ميلك شيك"
+    },
+    {
+      "id": "c05",
+      "name": "Frappe",
+      "image": null,
+      "items": [
+        {
+          "name": "Vanilla",
+          "description": "",
+          "price": 100,
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p118"
+          "id": "p048",
+          "name_ar": "فانيليا"
+        },
+        {
+          "name": "Caramel",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p049",
+          "name_ar": "كراميل"
+        },
+        {
+          "name": "Salted Caramel",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p050",
+          "name_ar": "سالتد كراميل"
+        },
+        {
+          "name": "Nutella",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p051",
+          "name_ar": "نوتيلا"
+        },
+        {
+          "name": "Lotus",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p052",
+          "name_ar": "لوتس"
         }
-      ]
+      ],
+      "name_ar": "فرابيه"
+    },
+    {
+      "id": "c04",
+      "name": "Mojito",
+      "image": null,
+      "items": [
+        {
+          "name": "Virgin",
+          "description": "",
+          "price": 65,
+          "available": true,
+          "badge": null,
+          "id": "p039",
+          "image": null,
+          "name_ar": "فيرجن"
+        },
+        {
+          "name": "Blueberry",
+          "description": "",
+          "price": 85,
+          "available": true,
+          "badge": null,
+          "id": "p040",
+          "image": null,
+          "name_ar": "بلوبيري"
+        },
+        {
+          "name": "Strawberry",
+          "description": "",
+          "price": 85,
+          "available": true,
+          "badge": null,
+          "id": "p041",
+          "image": null,
+          "name_ar": "فراولة"
+        },
+        {
+          "name": "Raspberry",
+          "description": "",
+          "price": 85,
+          "available": true,
+          "badge": null,
+          "id": "p042",
+          "image": null,
+          "name_ar": "رازبيري"
+        },
+        {
+          "name": "Peach",
+          "description": "",
+          "price": 85,
+          "available": true,
+          "badge": null,
+          "id": "p043",
+          "image": null,
+          "name_ar": "خوخ"
+        },
+        {
+          "name": "Passion fruit",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p044",
+          "image": null,
+          "name_ar": "باشون فروت"
+        },
+        {
+          "name": "Mango",
+          "description": "",
+          "price": 85,
+          "available": true,
+          "badge": null,
+          "id": "p045",
+          "image": null,
+          "name_ar": "مانجا"
+        },
+        {
+          "name": "Blue Coconut",
+          "description": "",
+          "price": 105,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p046",
+          "name_ar": "بلو كوكونت"
+        },
+        {
+          "name": "Pomegranate",
+          "description": "",
+          "price": 105,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p047",
+          "name_ar": "رمان"
+        }
+      ],
+      "name_ar": "موهيتو"
+    },
+    {
+      "id": "c02",
+      "name": "Ice Tea",
+      "image": null,
+      "items": [
+        {
+          "name": "Classic",
+          "description": "",
+          "price": 45,
+          "available": true,
+          "badge": null,
+          "id": "p021",
+          "image": null,
+          "name_ar": "كلاسيك"
+        },
+        {
+          "name": "Milk",
+          "description": "",
+          "price": 60,
+          "available": true,
+          "badge": null,
+          "id": "p022",
+          "image": null,
+          "name_ar": "ميلك"
+        },
+        {
+          "name": "Peach",
+          "description": "",
+          "price": 75,
+          "available": true,
+          "badge": null,
+          "id": "p023",
+          "image": null,
+          "name_ar": "خوخ"
+        },
+        {
+          "name": "Passion",
+          "description": "",
+          "price": 75,
+          "available": true,
+          "badge": null,
+          "id": "p024",
+          "image": null,
+          "name_ar": "باشون"
+        },
+        {
+          "name": "Raspberry",
+          "description": "",
+          "price": 75,
+          "available": true,
+          "badge": null,
+          "id": "p025",
+          "image": null,
+          "name_ar": "رازبيري"
+        }
+      ],
+      "name_ar": "آيس تي"
+    },
+    {
+      "id": "c06",
+      "name": "Fresh Juice",
+      "image": null,
+      "items": [
+        {
+          "name": "Mango",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p053",
+          "name_ar": "مانجا"
+        },
+        {
+          "name": "Strawberry",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p054",
+          "name_ar": "فراولة"
+        },
+        {
+          "name": "Guava",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p055",
+          "name_ar": "جوافة"
+        },
+        {
+          "name": "Banana Milk",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p056",
+          "name_ar": "موز بالحليب"
+        },
+        {
+          "name": "Kiwi",
+          "description": "",
+          "price": 100,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p057",
+          "name_ar": "كيوي"
+        },
+        {
+          "name": "Avocado",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p058",
+          "name_ar": "أفوكادو"
+        },
+        {
+          "name": "Orange",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p059",
+          "name_ar": "برتقال"
+        },
+        {
+          "name": "Lemon Mint",
+          "description": "",
+          "price": 75,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p060",
+          "name_ar": "ليمون نعناع"
+        },
+        {
+          "name": "Watermelon",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p061",
+          "name_ar": "بطيخ"
+        }
+      ],
+      "name_ar": "عصائر فريش"
+    },
+    {
+      "id": "c07",
+      "name": "Smoothie",
+      "image": null,
+      "items": [
+        {
+          "name": "Mango",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p062",
+          "name_ar": "مانجا"
+        },
+        {
+          "name": "Strawberry",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p063",
+          "name_ar": "فراولة"
+        },
+        {
+          "name": "Blueberry",
+          "description": "",
+          "price": 100,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p064",
+          "name_ar": "بلوبيري"
+        },
+        {
+          "name": "Watermelon",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p065",
+          "name_ar": "بطيخ"
+        },
+        {
+          "name": "Lemon Mint",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p066",
+          "name_ar": "ليمون نعناع"
+        }
+      ],
+      "name_ar": "سموذي"
+    },
+    {
+      "id": "cc4d9b11e",
+      "name": "Sunday ( ice cream )",
+      "image": null,
+      "items": [
+        {
+          "name": "Sunday Basic Medium",
+          "description": "",
+          "price": 45,
+          "available": true,
+          "badge": null,
+          "id": "pbd62bb79",
+          "image": null,
+          "name_ar": "صنداي بيسك وسط"
+        },
+        {
+          "name": "Sunday Basic Large",
+          "description": "",
+          "price": 70,
+          "available": true,
+          "badge": null,
+          "id": "pba865fc3",
+          "image": null,
+          "name_ar": "صنداي بيسك كبير"
+        },
+        {
+          "name": "Sunday Blueberry",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "id": "paff9a916",
+          "image": null,
+          "name_ar": "صنداي بلوبيري"
+        },
+        {
+          "name": "Sunday Strewbarry",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "id": "pb0963581",
+          "image": null,
+          "name_ar": "صنداي فراولة"
+        },
+        {
+          "name": "Sunday Caramel",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "id": "paf3f5c61",
+          "image": null,
+          "name_ar": "صنداي كراميل"
+        },
+        {
+          "name": "Sunday Chocolate",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "id": "p6c7d7bf5",
+          "image": null,
+          "name_ar": "صنداي شوكليت"
+        },
+        {
+          "name": "Sunday Kinder",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p1716f612",
+          "image": null,
+          "name_ar": "صنداي كيندر"
+        },
+        {
+          "name": "Sunday Lotus",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "id": "pf53de38c",
+          "image": null,
+          "name_ar": "صنداي لوتس"
+        },
+        {
+          "name": "Sunday Mango",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "id": "p22dd5a5f",
+          "image": null,
+          "name_ar": "صنداي مانجا"
+        },
+        {
+          "name": "Sunday Oreo",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "id": "pb8b627a1",
+          "image": null,
+          "name_ar": "صنداي أوريو"
+        },
+        {
+          "name": "Sunday Peach",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "id": "p2651fe95",
+          "image": null,
+          "name_ar": "صنداي خوخ"
+        },
+        {
+          "name": "Sunday Pistachio",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "pfa5af381",
+          "image": null,
+          "name_ar": "صنداي بيستاشيو"
+        },
+        {
+          "name": "Sunday Raspberry",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "id": "p5ef8173a",
+          "image": null,
+          "name_ar": "صنداي رازبيري"
+        },
+        {
+          "name": "Sunday Vanilla",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "id": "p8e2532d2",
+          "image": null,
+          "name_ar": "صنداي فانيليا"
+        }
+      ],
+      "name_ar": "صنداي (آيس كريم)"
+    },
+    {
+      "id": "c08",
+      "name": "Matcha",
+      "image": null,
+      "items": [
+        {
+          "name": "Hot Latte",
+          "description": "",
+          "price": 100,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p067",
+          "name_ar": "لاتيه هوت"
+        },
+        {
+          "name": "Hot Spanish",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p068",
+          "name_ar": "اسبانش هوت"
+        },
+        {
+          "name": "Latte",
+          "description": "",
+          "price": 100,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p069",
+          "name_ar": "لاتيه"
+        },
+        {
+          "name": "Spanish",
+          "description": "",
+          "price": 115,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p070",
+          "name_ar": "اسبانيش"
+        },
+        {
+          "name": "Blueberry",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p071",
+          "name_ar": "بلوبيري"
+        },
+        {
+          "name": "Strawberry",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p072",
+          "name_ar": "فراولة"
+        },
+        {
+          "name": "Caramel",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p073",
+          "name_ar": "كراميل"
+        },
+        {
+          "name": "Mango",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p074",
+          "name_ar": "مانجا"
+        }
+      ],
+      "name_ar": "ماتشا"
+    },
+    {
+      "id": "c09",
+      "name": "Suger Crepe",
+      "image": null,
+      "items": [
+        {
+          "name": "Dubai",
+          "description": "",
+          "price": 180,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p075",
+          "name_ar": "دبي"
+        },
+        {
+          "name": "Basic Crepe",
+          "description": "",
+          "price": 140,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p076",
+          "name_ar": "باسيك كريب"
+        },
+        {
+          "name": "Nutella",
+          "description": "",
+          "price": 120,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p077",
+          "name_ar": "نوتيلا"
+        },
+        {
+          "name": "Fettuccine",
+          "description": "",
+          "price": 120,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p078",
+          "name_ar": "فوتشيني"
+        }
+      ],
+      "name_ar": "كريب"
     },
     {
       "id": "c16",
@@ -1196,7 +1090,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p119"
+          "id": "p119",
+          "name_ar": "تركي سنجل"
         },
         {
           "name": "Turkish Double",
@@ -1205,7 +1100,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p120"
+          "id": "p120",
+          "name_ar": "تركي دبل"
         },
         {
           "name": "French Single",
@@ -1214,7 +1110,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p121"
+          "id": "p121",
+          "name_ar": "فرنساوي سنجل"
         },
         {
           "name": "French Double",
@@ -1223,7 +1120,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p122"
+          "id": "p122",
+          "name_ar": "فرنساوي دبل"
         },
         {
           "name": "Hazelnut Single",
@@ -1232,7 +1130,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p123"
+          "id": "p123",
+          "name_ar": "بندق سنجل"
         },
         {
           "name": "Hazelnut Double",
@@ -1241,9 +1140,11 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p124"
+          "id": "p124",
+          "name_ar": "بندق دبل"
         }
-      ]
+      ],
+      "name_ar": "قهوة تركي"
     },
     {
       "id": "c17",
@@ -1257,7 +1158,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p125"
+          "id": "p125",
+          "name_ar": "شاي"
         },
         {
           "name": "Green Tea",
@@ -1266,7 +1168,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p126"
+          "id": "p126",
+          "name_ar": "شاي أخضر"
         },
         {
           "name": "Karak Tea",
@@ -1275,25 +1178,28 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p127"
+          "id": "p127",
+          "name_ar": "شاي كرك"
         },
         {
           "name": "Sahlab",
           "description": "",
-          "price": 50,
+          "price": 40,
           "available": true,
           "badge": null,
+          "id": "p128",
           "image": null,
-          "id": "p128"
+          "name_ar": "سحلب"
         },
         {
           "name": "Sahlab with Nuts",
           "description": "",
-          "price": 70,
+          "price": 60,
           "available": true,
           "badge": null,
+          "id": "p129",
           "image": null,
-          "id": "p129"
+          "name_ar": "سحلب مكسرات"
         },
         {
           "name": "Hot Cider",
@@ -1302,7 +1208,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p130"
+          "id": "p130",
+          "name_ar": "هوت سيدر"
         },
         {
           "name": "Herbal Tea",
@@ -1311,9 +1218,423 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p131"
+          "id": "p131",
+          "name_ar": "أعشاب"
+        },
+        {
+          "name": "Strawberry Tea",
+          "description": "",
+          "price": 20,
+          "available": true,
+          "badge": null,
+          "id": "pdbc77d62",
+          "image": null,
+          "name_ar": "شاي فراولة"
+        },
+        {
+          "name": "Passion & Peach Tea",
+          "description": "",
+          "price": 20,
+          "available": true,
+          "badge": null,
+          "id": "p591c97ed",
+          "image": null,
+          "name_ar": "شاي باشون وخوخ"
         }
-      ]
+      ],
+      "name_ar": "شاي ومشروبات ساخنة"
+    },
+    {
+      "id": "c10",
+      "name": "Waffle",
+      "image": null,
+      "items": [
+        {
+          "name": "Nutella",
+          "description": "",
+          "price": 70,
+          "available": true,
+          "badge": null,
+          "id": "p079",
+          "image": null,
+          "name_ar": "نوتيلا"
+        },
+        {
+          "name": "Lotus",
+          "description": "",
+          "price": 70,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p080",
+          "name_ar": "لوتس"
+        },
+        {
+          "name": "Pistachio",
+          "description": "",
+          "price": 120,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p081",
+          "name_ar": "بيستاشيو"
+        },
+        {
+          "name": "Kinder",
+          "description": "",
+          "price": 120,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p082",
+          "name_ar": "كيندر"
+        },
+        {
+          "name": "Four Seasons",
+          "description": "",
+          "price": 120,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p083",
+          "name_ar": "فور سيزون"
+        },
+        {
+          "name": "Nutella Fruit",
+          "description": "",
+          "price": 100,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p084",
+          "name_ar": "نوتيلا فروت"
+        },
+        {
+          "name": "White Oreo",
+          "description": "",
+          "price": 120,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p085",
+          "name_ar": "وايت أوريو"
+        },
+        {
+          "name": "Addition Fruits",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "p3927190d",
+          "image": null,
+          "name_ar": "إضافة فواكه"
+        },
+        {
+          "name": "Addition Nuts",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "p5a44cd35",
+          "image": null,
+          "name_ar": "إضافة مكسرات"
+        }
+      ],
+      "name_ar": "وافل"
+    },
+    {
+      "id": "c12",
+      "name": "Pancakes",
+      "image": null,
+      "items": [
+        {
+          "name": "Nutella — 12 pcs",
+          "description": "",
+          "price": 60,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p088",
+          "name_ar": "نوتيلا — 12 قطعة"
+        },
+        {
+          "name": "Nutella — 20 pcs",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p089",
+          "name_ar": "نوتيلا — 20 قطعة"
+        },
+        {
+          "name": "Lotus — 12 pcs",
+          "description": "",
+          "price": 60,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p090",
+          "name_ar": "لوتس — 12 قطعة"
+        },
+        {
+          "name": "Lotus — 20 pcs",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p091",
+          "name_ar": "لوتس — 20 قطعة"
+        },
+        {
+          "name": "Kinder — 12 pcs",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p092",
+          "name_ar": "كيندر — 12 قطعة"
+        },
+        {
+          "name": "Kinder — 20 pcs",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p093",
+          "name_ar": "كيندر — 20 قطعة"
+        },
+        {
+          "name": "Pistachio — 12 pcs",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p094",
+          "name_ar": "بيستاشيو — 12 قطعة"
+        },
+        {
+          "name": "Pistachio — 20 pcs",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p095",
+          "name_ar": "بيستاشيو — 20 قطعة"
+        },
+        {
+          "name": "Four Seasons — 12 pcs",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p096",
+          "name_ar": "فور سيزون — 12 قطعة"
+        },
+        {
+          "name": "Four Seasons — 20 pcs",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p097",
+          "name_ar": "فور سيزون — 20 قطعة"
+        },
+        {
+          "name": "Fruit — 12 pcs",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p098",
+          "name_ar": "فروت — 12 قطعة"
+        },
+        {
+          "name": "Fruit — 20 pcs",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p099",
+          "name_ar": "فروت — 20 قطعة"
+        },
+        {
+          "name": "Oreo — 12 pcs",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p100",
+          "name_ar": "أوريو — 12 قطعة"
+        },
+        {
+          "name": "Oreo — 20 pcs",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p101",
+          "name_ar": "أوريو — 20 قطعة"
+        },
+        {
+          "name": "White — 12 pcs",
+          "description": "",
+          "price": 60,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p102",
+          "name_ar": "وايت — 12 قطعة"
+        },
+        {
+          "name": "White — 20 pcs",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p103",
+          "name_ar": "وايت — 20 قطعة"
+        }
+      ],
+      "name_ar": "بان كيك"
+    },
+    {
+      "id": "c14",
+      "name": "Om Ali",
+      "image": null,
+      "items": [
+        {
+          "name": "Nutella",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p108",
+          "name_ar": "نوتيلا"
+        },
+        {
+          "name": "Plain",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p109",
+          "name_ar": "سادة"
+        },
+        {
+          "name": "Nuts",
+          "description": "",
+          "price": 80,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p110",
+          "name_ar": "مكسرات"
+        },
+        {
+          "name": "Fruit",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p111",
+          "name_ar": "فروت"
+        },
+        {
+          "name": "Tariii",
+          "description": "",
+          "price": 130,
+          "available": true,
+          "badge": null,
+          "id": "p112",
+          "image": null,
+          "name_ar": "تري"
+        }
+      ],
+      "name_ar": "أم علي"
+    },
+    {
+      "id": "c15",
+      "name": "Freska",
+      "image": null,
+      "items": [
+        {
+          "name": "Nutella",
+          "description": "",
+          "price": 40,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p113",
+          "name_ar": "نوتيلا"
+        },
+        {
+          "name": "Lotus",
+          "description": "",
+          "price": 40,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p114",
+          "name_ar": "لوتس"
+        },
+        {
+          "name": "Pistachio",
+          "description": "",
+          "price": 60,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p115",
+          "name_ar": "بيستاشيو"
+        },
+        {
+          "name": "Kinder",
+          "description": "",
+          "price": 60,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p116",
+          "name_ar": "كيندر"
+        },
+        {
+          "name": "Oreo",
+          "description": "",
+          "price": 60,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p117",
+          "name_ar": "أوريو"
+        },
+        {
+          "name": "Strawberry",
+          "description": "",
+          "price": 60,
+          "available": true,
+          "badge": null,
+          "image": null,
+          "id": "p118",
+          "name_ar": "فراولة"
+        }
+      ],
+      "name_ar": "فريسكا"
     },
     {
       "id": "c18",
@@ -1327,7 +1648,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p200"
+          "id": "p200",
+          "name_ar": "كوكيز كلاسيك"
         },
         {
           "name": "Double Chocolate Cookies",
@@ -1336,7 +1658,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p201"
+          "id": "p201",
+          "name_ar": "كوكيز دابل شوكليت"
         },
         {
           "name": "Red Velvet Cookies",
@@ -1345,16 +1668,18 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p202"
+          "id": "p202",
+          "name_ar": "كوكيز ريد فيلفت"
         },
         {
-          "name": "Cookie Cake",
+          "name": "Cookies Cake",
           "description": "",
           "price": 80,
           "available": true,
           "badge": null,
+          "id": "p203",
           "image": null,
-          "id": "p203"
+          "name_ar": "كوكيز كيك"
         },
         {
           "name": "Tiramisu",
@@ -1363,7 +1688,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p204"
+          "id": "p204",
+          "name_ar": "تراميسو"
         },
         {
           "name": "Tiramisu Beads",
@@ -1372,7 +1698,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p205"
+          "id": "p205",
+          "name_ar": "تراميسو بيدز"
         },
         {
           "name": "Red Velvet Cake",
@@ -1381,16 +1708,18 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p206"
+          "id": "p206",
+          "name_ar": "ريد فيلفت كيك"
         },
         {
           "name": "Matilda Cake",
           "description": "",
-          "price": 100,
+          "price": 110,
           "available": true,
           "badge": null,
+          "id": "p207",
           "image": null,
-          "id": "p207"
+          "name_ar": "كيك ماتيلدا"
         },
         {
           "name": "Snickers Cake",
@@ -1399,7 +1728,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p208"
+          "id": "p208",
+          "name_ar": "سنكرز كيك"
         },
         {
           "name": "Kinder Cake",
@@ -1408,34 +1738,98 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p209"
+          "id": "p209",
+          "name_ar": "كيندر كيك"
         },
         {
-          "name": "Classic Cheesecake",
+          "name": "Cheesecake Classic",
           "description": "",
           "price": 70,
           "available": true,
           "badge": null,
+          "id": "p210",
           "image": null,
-          "id": "p210"
+          "name_ar": "تشيز كيك كلاسيك"
         },
         {
-          "name": "Fluffy Cheesecake",
+          "name": "Cheesecake Nuttela",
           "description": "",
           "price": 90,
           "available": true,
           "badge": null,
+          "id": "p211",
           "image": null,
-          "id": "p211"
+          "name_ar": "تشيز كيك نوتيلا"
         },
         {
-          "name": "San Sebastian",
+          "name": "Cheesecake Strawberry",
           "description": "",
-          "price": 60,
+          "price": 90,
           "available": true,
           "badge": null,
+          "id": "p745f6092",
           "image": null,
-          "id": "p212"
+          "name_ar": "تشيز كيك فراولة"
+        },
+        {
+          "name": "Cheesecake Blueberry",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p423841ff",
+          "image": null,
+          "name_ar": "تشيز كيك بلوبيري"
+        },
+        {
+          "name": "Cheesecake Mango",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p1b5a22b2",
+          "image": null,
+          "name_ar": "تشيز كيك مانجا"
+        },
+        {
+          "name": "Cheesecake Pistachio",
+          "description": "",
+          "price": 100,
+          "available": true,
+          "badge": null,
+          "id": "pbe19bd86",
+          "image": null,
+          "name_ar": "تشيز كيك بيستاشيو"
+        },
+        {
+          "name": "Cheesecake Raspberry",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p8cb774a2",
+          "image": null,
+          "name_ar": "تشيز كيك رازبيري"
+        },
+        {
+          "name": "Cheesecake Kinder",
+          "description": "",
+          "price": 100,
+          "available": true,
+          "badge": null,
+          "id": "p84eb2cac",
+          "image": null,
+          "name_ar": "تشيز كيك كيندر"
+        },
+        {
+          "name": "San Sbastian",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p90ba9f52",
+          "image": null,
+          "name_ar": "سان سباستيان"
         },
         {
           "name": "Brownies",
@@ -1443,8 +1837,9 @@
           "price": 55,
           "available": true,
           "badge": null,
+          "id": "p0639c28e",
           "image": null,
-          "id": "p213"
+          "name_ar": "براونيز"
         },
         {
           "name": "Cinnabon",
@@ -1452,66 +1847,410 @@
           "price": 65,
           "available": true,
           "badge": null,
+          "id": "p65be7c85",
           "image": null,
-          "id": "p214"
-        },
-        {
-          "name": "Extra",
-          "description": "",
-          "price": 20,
-          "available": true,
-          "badge": null,
-          "image": null,
-          "id": "p215"
+          "name_ar": "سينابون"
         }
-      ]
+      ],
+      "name_ar": "حلويات"
     },
     {
-      "id": "c19",
-      "name": "Fast Food",
+      "id": "cc2a76b65",
+      "name": "Profiterole",
       "image": null,
       "items": [
         {
-          "name": "Burger",
+          "name": "Profiterole nutella",
           "description": "",
-          "price": 0,
+          "price": 75,
           "available": true,
           "badge": null,
+          "id": "p3b67f736",
           "image": null,
-          "id": "p301"
+          "name_ar": "بروفيترول نوتيلا"
         },
         {
-          "name": "Cheese Burger",
+          "name": "Profiterole Lotus",
           "description": "",
-          "price": 0,
+          "price": 75,
           "available": true,
           "badge": null,
+          "id": "p5bd955d1",
           "image": null,
-          "id": "p302"
+          "name_ar": "بروفيترول لوتس"
         },
         {
-          "name": "Texas Burger",
+          "name": "Profiterole pistachio",
           "description": "",
-          "price": 0,
+          "price": 90,
           "available": true,
           "badge": null,
+          "id": "pd52eb05b",
           "image": null,
-          "id": "p303"
+          "name_ar": "بروفيترول بيستاشيو"
         },
         {
-          "name": "Sweet Chili Burger",
+          "name": "Profiterole Kinder",
           "description": "",
-          "price": 0,
+          "price": 90,
           "available": true,
           "badge": null,
+          "id": "p1733d53c",
           "image": null,
-          "id": "p304"
+          "name_ar": "بروفيترول كيندر"
+        },
+        {
+          "name": "Profiterole Oreo",
+          "description": "",
+          "price": 90,
+          "available": true,
+          "badge": null,
+          "id": "p5e30681c",
+          "image": null,
+          "name_ar": "بروفيترول أوريو"
+        },
+        {
+          "name": "Profiterole Treiii",
+          "description": "",
+          "price": 110,
+          "available": true,
+          "badge": null,
+          "id": "peba08026",
+          "image": null,
+          "name_ar": "بروفيترول تري"
+        },
+        {
+          "name": "Éclair",
+          "description": "",
+          "price": 50,
+          "available": true,
+          "badge": null,
+          "id": "p33e40cd9",
+          "image": null,
+          "name_ar": "إكلير"
         }
-      ]
+      ],
+      "name_ar": "بروفيترول"
+    },
+    {
+      "id": "c4b59ed25",
+      "name": "Soft Drink",
+      "image": null,
+      "items": [
+        {
+          "name": "Cocacola",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "p459db74f",
+          "image": null,
+          "name_ar": "كوكاكولا"
+        },
+        {
+          "name": "Dew",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "p1974334d",
+          "image": null,
+          "name_ar": "ماونتن ديو"
+        },
+        {
+          "name": "Fayrouz Pinapple",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "p77cddde9",
+          "image": null,
+          "name_ar": "فيروز أناناس"
+        },
+        {
+          "name": "Fury",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "pe246c77c",
+          "image": null,
+          "name_ar": "فيوري"
+        },
+        {
+          "name": "Mirinda",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "p365e7a2c",
+          "image": null,
+          "name_ar": "ميراندا"
+        },
+        {
+          "name": "Pepsi",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "pfee4ac47",
+          "image": null,
+          "name_ar": "بيبسي"
+        },
+        {
+          "name": "Pepsi Diet",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "pcf387cf9",
+          "image": null,
+          "name_ar": "بيبسي دايت"
+        },
+        {
+          "name": "Red Bull Classic",
+          "description": "",
+          "price": 75,
+          "available": true,
+          "badge": null,
+          "id": "pb8b2ffb3",
+          "image": null,
+          "name_ar": "ريد بول كلاسيك"
+        },
+        {
+          "name": "Red Bull Coconut & Berry",
+          "description": "",
+          "price": 75,
+          "available": true,
+          "badge": null,
+          "id": "p1f8b7577",
+          "image": null,
+          "name_ar": "ريد بول جوز الهند والتوت"
+        },
+        {
+          "name": "Red Bull Peach",
+          "description": "",
+          "price": 75,
+          "available": true,
+          "badge": null,
+          "id": "p3aa5e014",
+          "image": null,
+          "name_ar": "ريد بول خوخ"
+        },
+        {
+          "name": "Red Bull Pomelo",
+          "description": "",
+          "price": 75,
+          "available": true,
+          "badge": null,
+          "id": "p237f90cb",
+          "image": null,
+          "name_ar": "ريد بول بوميلو"
+        },
+        {
+          "name": "Red Bull Suger Free",
+          "description": "",
+          "price": 75,
+          "available": true,
+          "badge": null,
+          "id": "p99a62d7a",
+          "image": null,
+          "name_ar": "ريد بول بدون سكر"
+        },
+        {
+          "name": "Red Bull Zero",
+          "description": "",
+          "price": 75,
+          "available": true,
+          "badge": null,
+          "id": "p75abb044",
+          "image": null,
+          "name_ar": "ريد بول زيرو"
+        },
+        {
+          "name": "Schweppes",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "p3d258b37",
+          "image": null,
+          "name_ar": "شويبس"
+        },
+        {
+          "name": "Seven up",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "pa69a48b7",
+          "image": null,
+          "name_ar": "سفن أب"
+        },
+        {
+          "name": "Sting",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "pc82a97ba",
+          "image": null,
+          "name_ar": "ستينج"
+        },
+        {
+          "name": "Twist Classic",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "pce25744a",
+          "image": null,
+          "name_ar": "تويست كلاسيك"
+        },
+        {
+          "name": "Twist Blueberry Island",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "p76435689",
+          "image": null,
+          "name_ar": "تويست بلوبيري آيلاند"
+        },
+        {
+          "name": "Twist Strewbarry",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "pf8679d31",
+          "image": null,
+          "name_ar": "تويست فراولة"
+        },
+        {
+          "name": "Twist Watermelon",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "pa8e034f1",
+          "image": null,
+          "name_ar": "تويست بطيخ"
+        },
+        {
+          "name": "V Cola",
+          "description": "",
+          "price": 30,
+          "available": true,
+          "badge": null,
+          "id": "pefbbb5ff",
+          "image": null,
+          "name_ar": "في كولا"
+        },
+        {
+          "name": "Water",
+          "description": "",
+          "price": 10,
+          "available": true,
+          "badge": null,
+          "id": "pf27d456a",
+          "image": null,
+          "name_ar": "مياه"
+        }
+      ],
+      "name_ar": "مشروبات غازية"
+    },
+    {
+      "id": "c19",
+      "name": "Beef Sandwich",
+      "image": null,
+      "items": [
+        {
+          "name": "Burger Single",
+          "description": "",
+          "price": 105,
+          "available": true,
+          "badge": null,
+          "id": "p301",
+          "image": null,
+          "name_ar": "برجر سنجل"
+        },
+        {
+          "name": "Burger double",
+          "description": "",
+          "price": 155,
+          "available": true,
+          "badge": null,
+          "id": "p0dc67025",
+          "image": null,
+          "name_ar": "برجر دبل"
+        },
+        {
+          "name": "Cheese Burger single",
+          "description": "",
+          "price": 115,
+          "available": true,
+          "badge": null,
+          "id": "p5a29d40f",
+          "image": null,
+          "name_ar": "تشيز برجر سنجل"
+        },
+        {
+          "name": "Cheese Burger double",
+          "description": "",
+          "price": 165,
+          "available": true,
+          "badge": null,
+          "id": "pdf4a6b02",
+          "image": null,
+          "name_ar": "تشيز برجر دبل"
+        },
+        {
+          "name": "Texas Burger single",
+          "description": "",
+          "price": 115,
+          "available": true,
+          "badge": null,
+          "id": "pdb0a074a",
+          "image": null,
+          "name_ar": "تكساس برجر سنجل"
+        },
+        {
+          "name": "Texas Burger double",
+          "description": "",
+          "price": 165,
+          "available": true,
+          "badge": null,
+          "id": "p46c59298",
+          "image": null,
+          "name_ar": "تكساس برجر دبل"
+        },
+        {
+          "name": "Sweet Chili Burger single",
+          "description": "",
+          "price": 115,
+          "available": true,
+          "badge": null,
+          "id": "p1a020400",
+          "image": null,
+          "name_ar": "سويت شيلي برجر سنجل"
+        },
+        {
+          "name": "Sweet Chili Burgerb double",
+          "description": "",
+          "price": 165,
+          "available": true,
+          "badge": null,
+          "id": "p8c5bc6f0",
+          "image": null,
+          "name_ar": "سويت شيلي برجر دبل"
+        }
+      ],
+      "name_ar": "ساندوتش بيف"
     },
     {
       "id": "c20",
-      "name": "Strips Sandwich",
+      "name": "Chickens Sandwich",
       "image": null,
       "items": [
         {
@@ -1521,7 +2260,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p305"
+          "id": "p305",
+          "name_ar": "تشيكن شيدر"
         },
         {
           "name": "Chicken BBQ",
@@ -1530,7 +2270,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p306"
+          "id": "p306",
+          "name_ar": "تشيكن باربيكيو"
         },
         {
           "name": "Chicken Ranch",
@@ -1539,7 +2280,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p307"
+          "id": "p307",
+          "name_ar": "تشيكن رانش"
         },
         {
           "name": "Chicken Nashville",
@@ -1548,9 +2290,21 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p308"
+          "id": "p308",
+          "name_ar": "تشيكن ناشفل"
+        },
+        {
+          "name": "Nashville Hot Chicken Sandwich",
+          "description": "",
+          "price": null,
+          "available": true,
+          "badge": null,
+          "id": "pcf4d3d5a",
+          "image": null,
+          "name_ar": "ساندوتش ناشفل هوت تشيكن"
         }
-      ]
+      ],
+      "name_ar": "ساندوتش تشيكن"
     },
     {
       "id": "c21",
@@ -1564,7 +2318,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p309"
+          "id": "p309",
+          "name_ar": "ألفريدو"
         },
         {
           "name": "Negresco",
@@ -1573,7 +2328,8 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p310"
+          "id": "p310",
+          "name_ar": "نجرسكو"
         },
         {
           "name": "Spicy Arrabbiata",
@@ -1582,9 +2338,11 @@
           "available": true,
           "badge": null,
           "image": null,
-          "id": "p311"
+          "id": "p311",
+          "name_ar": "أرابياتا حار"
         }
-      ]
+      ],
+      "name_ar": "باستا"
     },
     {
       "id": "c22",
@@ -1592,13 +2350,24 @@
       "image": null,
       "items": [
         {
+          "name": "Pomfret",
+          "description": "",
+          "price": 0,
+          "available": true,
+          "badge": null,
+          "id": "p312",
+          "image": null,
+          "name_ar": "بومفريت"
+        },
+        {
           "name": "Chicken Fries",
           "description": "",
           "price": 0,
           "available": true,
           "badge": null,
+          "id": "p313",
           "image": null,
-          "id": "p312"
+          "name_ar": "تشيكن فرايز"
         },
         {
           "name": "Burger Fries",
@@ -1606,8 +2375,9 @@
           "price": 0,
           "available": true,
           "badge": null,
+          "id": "p314",
           "image": null,
-          "id": "p313"
+          "name_ar": "برجر فرايز"
         },
         {
           "name": "Cheddar Fries",
@@ -1615,8 +2385,9 @@
           "price": 0,
           "available": true,
           "badge": null,
+          "id": "p315",
           "image": null,
-          "id": "p314"
+          "name_ar": "شيدر فرايز"
         },
         {
           "name": "Smoky Fries",
@@ -1624,8 +2395,37 @@
           "price": 0,
           "available": true,
           "badge": null,
+          "id": "pbb54331a",
           "image": null,
-          "id": "p315"
+          "name_ar": "سموك فرايز"
+        }
+      ],
+      "name_ar": "فرايز"
+    },
+    {
+      "id": "c488c0c51",
+      "name": "صيامى",
+      "image": null,
+      "items": [
+        {
+          "name": "Crepe Potatos",
+          "description": "",
+          "price": 50,
+          "available": true,
+          "badge": null,
+          "id": "p9b731ec8",
+          "image": null,
+          "name_ar": "كريب بطاطس"
+        },
+        {
+          "name": "Potatos frensh sandwich",
+          "description": "",
+          "price": 35,
+          "available": true,
+          "badge": null,
+          "id": "pf6df6592",
+          "image": null,
+          "name_ar": "ساندوتش بطاطس فرنش"
         }
       ]
     }

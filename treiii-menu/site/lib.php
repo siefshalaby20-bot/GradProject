@@ -8,7 +8,7 @@ function load_menu(): array {
     $j = @file_get_contents(ROOT . '/data/menu.json');
     $m = $j ? json_decode($j, true) : null;
     if (!is_array($m)) $m = [];
-    $m['site'] = ($m['site'] ?? []) + ['name' => 'TreIII', 'tagline' => '', 'title' => 'TreIII — Café Menu', 'description' => '', 'url' => 'https://treiii.online', 'lang' => 'en', 'currency' => 'EGP', 'ogImage' => 'assets/og.png'];
+    $m['site'] = ($m['site'] ?? []) + ['name' => 'TreIII', 'tagline' => '', 'title' => 'TreIII — Café Menu', 'description' => '', 'url' => 'https://treiii.online', 'lang' => 'en', 'currency' => 'EGP', 'currency_ar' => 'ج.م', 'tagline_ar' => '', 'ogImage' => 'assets/og.png'];
     $m['categories'] = $m['categories'] ?? [];
     return $m;
 }
@@ -27,10 +27,22 @@ function save_menu(array $m): bool {
 
 function new_id(string $prefix): string { return $prefix . bin2hex(random_bytes(4)); }
 
-function fmt_price($p, string $cur): string {
+/** Bilingual text: both spans are rendered, CSS shows the active language. Falls back to English when no Arabic. */
+function bi($en, $ar): string {
+    $ar = trim((string)$ar);
+    if ($ar === '') return esc($en);
+    return '<span class="en">' . esc($en) . '</span><span class="ar" lang="ar">' . esc($ar) . '</span>';
+}
+
+function badge_html(string $b): string {
+    $map = ['Best Seller' => 'الأكثر مبيعًا', 'New' => 'جديد', 'Recommended' => 'موصى به'];
+    return bi($b, $map[$b] ?? null);
+}
+
+function fmt_price($p, array $site): string {
     if ($p === null || $p === '') return '—';
-    $n = (float)$p;
-    return rtrim(rtrim(number_format($n, 2, '.', ''), '0'), '.') . '<small>' . esc($cur) . '</small>';
+    $n = rtrim(rtrim(number_format((float)$p, 2, '.', ''), '0'), '.');
+    return $n . '<small>' . bi($site['currency'], $site['currency_ar']) . '</small>';
 }
 
 /** Validate, resize (max 900px) and store an uploaded image. Returns relative path or throws. */
